@@ -1,0 +1,115 @@
+
+:root {
+  --naranja: #d9822b;
+  --rojo: #dc3545;
+  --oscuro: #212529;
+  --fondo: #fff8f0;
+}
+
+/* ---------- General ---------- */
+body {
+  background-color: var(--fondo);
+  color: var(--oscuro);
+}
+
+/* ---------- Menú ---------- */
+.navbar .nav-link:hover {
+  color: var(--rojo);
+}
+
+/* ---------- Carrusel ---------- */
+.banner {
+  height: 320px;
+  object-fit: cover;               
+  background-color: var(--naranja); 
+}
+
+/* ---------- Títulos y textos ---------- */
+.titulo {
+  margin-bottom: 1.5rem;
+  letter-spacing: 1px;
+}
+
+.subtitulo {
+  color: #6c757d;
+}
+
+.texto-chico {
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+.icono-grande {
+  font-size: 2.5rem;
+  color: var(--naranja);
+}
+
+/* ---------- Tarjetas (bloques blancos con sombra) ---------- */
+.tarjeta {
+  background-color: white;
+  border: 1px solid #e9ecef;
+  border-radius: 10px;
+  padding: 1.5rem;
+  height: 100%;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tarjeta:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Tarjeta oscura de la promoción */
+.tarjeta-oscura {
+  background-color: var(--oscuro);
+  color: white;
+}
+
+.tarjeta-oscura .texto-chico {
+  color: #dee2e6;
+}
+
+.etiqueta {
+  color: #ffc107;
+  font-size: 0.8rem;
+  margin-bottom: 0.25rem;
+}
+
+/* ---------- Página Nosotros ---------- */
+.foto-equipo {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border: 3px solid var(--naranja);
+}
+
+/* ---------- Página Contactos ---------- */
+.info-contacto i {
+  margin-right: 4px;
+}
+
+.mapa iframe {
+  width: 100%;
+  height: 380px;
+  border: 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* ---------- Pie de página ---------- */
+.pie {
+  background-color: var(--oscuro);
+  color: white;
+}
+
+/* ---------- Pantallas pequeñas (celulares) ---------- */
+@media (max-width: 576px) {
+  .banner {
+    height: 200px;
+  }
+
+  .mapa iframe {
+    height: 280px;
+  }
+}
